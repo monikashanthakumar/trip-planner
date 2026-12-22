@@ -1,9 +1,7 @@
+import TripsPage from "./pages/TripsPage";
+
 function App() {
-  return (
-    <div>
-      <h1>Trip Planner</h1>
-    </div>
-  )
+  return <TripsPage />;
 }
 
 export default App;
